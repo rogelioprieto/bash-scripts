@@ -75,7 +75,7 @@ create_backup_instance_directory() {
 		done
 	fi
 
-	mkdir $backup_output_directory
+	mkdir -p $backup_output_directory
 
 }
 
