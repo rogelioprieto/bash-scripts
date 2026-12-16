@@ -30,7 +30,7 @@ read -p "Proceed to delete ALL these disabled snap apps (Y/N)? " response
 #response=${response,,}
 response=$(echo "$response" | tr '[:upper:]' '[:lower:]')
 
-echo "Resṕonse was: "$response
+echo "Response was: "$response
 if [ "$response" = "y" ]; then
     # Ensure the script is run with root privileges
     # if [[ $EUID -ne 0 ]]; then
