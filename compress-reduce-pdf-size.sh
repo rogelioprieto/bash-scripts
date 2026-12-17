@@ -14,14 +14,24 @@ then
 	exit
 fi
 
+🖥️ 
+📘
+🖨️
+📰
+🛠️
 
+• 🖥️ /screen (72 DPI, smallest possible file size)
+• 📖 /ebook (around 150 DPI, medium resolution)
+• 🖨️ /printer (300 DPI, high quality)
+• 💎 /prepress (Highest quality setting)
+• ⚙️ /defa
 
 echo "Files will be created with these qualities:"
-echo "/screen    (72 DPI), smallest possible file size"
-echo "/ebook     (around 150 DPI) medium resolution"
-echo "/printer   (300 DPI)"
-echo "/prepress   highest quality setting"
-echo "/default   a balance between /screen and /printer"
+echo "🖥️ /screen    (72 DPI), smallest possible file size"
+echo "📖 /ebook     (around 150 DPI) medium resolution"
+echo "🖨️ /printer   (300 DPI)"
+echo "💎 /prepress   highest quality setting"
+echo "⚙️ /default   a balance between /screen and /printer"
 echo "----"
 #/screen    (72 DPI), smallest possible file size
 #/ebook     (around 150 DPI) medium resolution
